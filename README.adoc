@@ -1,7 +1,8 @@
 == lilcaSoundDriverFC
 
 === リファレンス
-lSDFC_reference.md
+
+link:Documents/lSDFC.md[lSDFC リファレンス]
 
 === 課題
 * 曲データの肥大化(最適化大変)
