@@ -1,5 +1,5 @@
 ---
-title: "lilcaSoundDriverFC 仕様書"
+title: "lilcaSoundDriverFC リファレンス"
 author: "lilca reload(Masayuki Ise)"
 date: "2025-12-08"
 ---
