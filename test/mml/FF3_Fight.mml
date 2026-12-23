@@ -1,0 +1,7 @@
+#LABEL Song_tto_lilca
+
+@EN0 = { 0  0 | 4  0 2  0 -4 0 0 -2 0 0}
+
+AB t170 v10
+A o4 l4 @2 a2 b >c2. d e a g e f+8 d8 r4 r2
+A    l4  EN0 a2 b >c2. d e a g e f+8 d8 r4 r2 ENOF

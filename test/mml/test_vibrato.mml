@@ -1,0 +1,35 @@
+#LABEL Song_tto_lilca
+
+@MP0 = { 2 31 128 } ; 本家っぽく
+@MP1 = { 2 7 255}
+
+
+A o3 @2
+A cger
+A MP0 cger MPOF
+A MP1 cger MPOF
+A o4 @2
+A cger
+A MP0 cger MPOF
+A MP1 cger MPOF
+A o7 @2
+A cger
+A MP0 cger MPOF
+A MP1 cger MPOF
+
+
+C [[r1]3]3
+C o2
+C cger
+C MP0 cger MPOF
+C MP1 cger MPOF
+
+C o3
+C cger
+C MP0 cger MPOF
+C MP1 cger MPOF
+
+C o6
+C cger
+C MP0 cger MPOF
+C MP1 cger MPOF

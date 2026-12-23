@@ -1,0 +1,14 @@
+#LABEL Song_tto_lilca
+
+@MP0 = {2 31 64}
+
+ABCD l8
+A @2
+B @1
+A arar a_a_a_a
+;B r1   arar a_a_a_a
+;C r1r1 arar a_a_a_a
+;D r1r1r1 arar a_a_a_a
+A r MP0 arar aaaa 
+A r arar a_a_a_a
+A r arar a2 MPOF

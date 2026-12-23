@@ -1,0 +1,21 @@
+#LABEL Song_tto_lilca
+
+@EP0 = { 0 0 | 8 } ;
+@EP1={ -1 }
+@EP2 = { 0 | -1 -1 -1 -1 1 1 1 1 }
+@EP3={ 0 126 }
+
+A @2
+A br
+A EP0 br EPOF
+A EP1 br EPOF
+A EP2 br EPOF
+A EP3 br EPOF
+
+A r
+A t170 v10 o4 l4
+A    a2 b >c2. d e a g e f+8 d8 < r4 r2
+A EP0 a2 b >c2. d e a g e f+8 d8 < r4 r2 EPOF
+A EP1 a2 b >c2. d e a g e f+8 d8 < r4 r2 EPOF
+A EP2 a2 b >c2. d e a g e f+8 d8 < r4 r2 EPOF
+A EP3 a2 b >c2. d e a g e f+8 d8 < r4 r2 EPOF

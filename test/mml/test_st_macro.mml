@@ -1,0 +1,10 @@
+#LABEL Song_tto_lilca
+
+
+A.macro1 t120 l8 @2cde$macro2
+A.macro2 t120 l8 fgab>c<
+
+ABCDE t120
+A r[cde]2
+A $macro1
+A cdefgab>c
