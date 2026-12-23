@@ -35,7 +35,7 @@ PPU_MASK_REG_CLONE:
 
 .include "../inc/lib_print.inc"
 .include "../inc/lib_controller.inc"
-.import "../inc/lib_sound.inc"
+.import "../lib/lsdfc.lib"
 
 .segment "CODE"
 ;------------------------------------------------------------
