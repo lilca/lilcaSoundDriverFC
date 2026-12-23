@@ -179,7 +179,7 @@ REPEAT_STACK_NOZ_REG:
 ; address = base + note * 2
 ;---------------------------------
 .segment "DATA"
-.include "../inc/lib_sound_table.inc"
+.include "./lib_sound_table.inc"
 
 
 ;---------------------------------
