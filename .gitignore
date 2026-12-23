@@ -1,1 +1,16 @@
+# macOS
 .DS_Store
+
+# Swift (mml2nes)
+.build/
+.swiftpm/
+xcuserdata/
+tools/bin/
+
+# ライブラリ・テストROMのビルド成果物
+build/
+*.o
+*.lib
+*.nes
+*.map
+*.dbg
