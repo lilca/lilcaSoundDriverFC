@@ -26,7 +26,11 @@ PPU_MASK_REG_CLONE:
 ; 曲データ(ROM)
 ;------------------------------------------------------------
 .segment "DATA"
-.include "../inc/tto_lilca.mml.inc"
+.include "../test/mml/etwas-mann.inc"
+;.include "../test/mml/test_pitch.inc"
+;.include "../test/mml/test_st_macro.inc"
+;.include "../test/mml/test_tie.inc"
+;.include "../test/mml/test_vibrato.inc"
 
 ;------------------------------------------------------------
 ; プログラムデータ(ROM)
@@ -35,7 +39,9 @@ PPU_MASK_REG_CLONE:
 
 .include "../inc/lib_print.inc"
 .include "../inc/lib_controller.inc"
-.import "../lib/lsdfc.lib"
+; ライブラリから
+.import InitSoundPlayer, PlaySong, SoundPlayer
+.importzp g_SoundAddress
 
 .segment "CODE"
 ;------------------------------------------------------------
@@ -395,3 +401,9 @@ IRQ:
 .word NMI       ; NMIハンドラ
 .word RESET     ; リセットベクタ（スタート地点）
 .word IRQ       ; IRQハンドラ（未使用）
+
+;------------------------------------------------------------
+; CHR-ROM
+;------------------------------------------------------------
+.segment "CHARS"
+.incbin "../chr/test_rom.chr"

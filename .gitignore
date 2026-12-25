@@ -14,3 +14,4 @@ build/
 *.nes
 *.map
 *.dbg
+test/mml/*.inc

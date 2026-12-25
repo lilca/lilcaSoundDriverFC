@@ -1,4 +1,10 @@
 ;------------------------------------------------------------
+; エントリーなど
+;------------------------------------------------------------
+.export InitSoundPlayer, PlaySong, SoundPlayer
+.exportzp g_SoundAddress
+
+;------------------------------------------------------------
 ; 各パラメータのデフォルト
 ;------------------------------------------------------------
 .define DEFAULT_VOLUME  10
@@ -178,7 +184,7 @@ REPEAT_STACK_NOZ_REG:
 ; ノートテーブル base = PulseTimerTable:
 ; address = base + note * 2
 ;---------------------------------
-.segment "DATA"
+.segment "RODATA"; "DATA"
 .include "./lib_sound_table.inc"
 
 
