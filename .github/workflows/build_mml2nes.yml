@@ -1,0 +1,14 @@
+name: mml2nes
+on: [push, pull_request]
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v6
+      - run: swift --version
+      - run: sh tools/build_mml2nes.sh
+      - uses: actions/upload-artifact@v6
+        with:
+          name: mml2nes-linux
+          path: tools/bin/mml2nes
