@@ -34,15 +34,32 @@ func bytesToAssemblyString(_ bytes: [UInt8], _ label: String) -> String {
             continue
         }
         // 通常
-        line.append(String(format: "$%02X", cur))
-        if line.count == chunkSize {
-            flushLine()
+        let count = getLength(cur);
+        for _ in 0..<count {
+          line.append(String(format: "$%02X", bytes[idx]))
+          if line.count == chunkSize {
+              flushLine()
+          }
+          idx += 1    // 1バイト進める
         }
-        idx += 1    // 1バイト進める
     }
     // 最後っぺ
     flushLine()
     return result.joined(separator: "\n")
+}
+
+// 命令長取得
+func getLength(_ order: UInt8) -> Int {
+  switch order {
+    case lilcaMMLOrder.note.rawValue:
+      return 3; // 命令, 音程, 長さ
+    case lilcaMMLOrder.rest.rawValue,         // 命令, 長さ
+         lilcaMMLOrder.rest_nop.rawValue,     // 命令, 長さ
+         lilcaMMLOrder.pitch_shift.rawValue:  // 命令, ピッチ
+      return 2;
+    default:
+      return 1; // 命令のみ
+  }
 }
 
 func toInc(_ data: MMLData) -> (stream: String, size: [Int]) {
@@ -96,7 +113,7 @@ func toInc(_ data: MMLData) -> (stream: String, size: [Int]) {
     asmString += "; --------------------------------------------------\n"
     asmString += "; ステートメントマクロのデータ\n"
     asmString += "; --------------------------------------------------\n"
-    for st in stList {
+    for st in stList.sorted(by: {$0.key < $1.key}) {  // 番号順ソート済み
         asmString += "\(labelString)_ST_MACRO_\(st.key):\n"
         asmString += bytesToAssemblyString(st.value, labelString)
         asmString += "\n"

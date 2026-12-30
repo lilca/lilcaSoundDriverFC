@@ -1,6 +1,9 @@
 # macOS
 .DS_Store
 
+# VS CODE
+.vscode/
+
 # Swift (mml2nes)
 .build/
 .swiftpm/
